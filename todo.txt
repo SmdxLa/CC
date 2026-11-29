@@ -9,4 +9,6 @@ https://awesome-copilot.github.com/skills
 agent AFF
 
 
+status.md 记录状态
+
 
