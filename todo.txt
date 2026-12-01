@@ -10,4 +10,6 @@ agent AFF
 
 status.md 记录状态
 
+Microsoft.EntityFrameworkCore.SqlServer
+
 
