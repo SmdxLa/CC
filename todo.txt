@@ -12,4 +12,4 @@ status.md 记录状态
 
 Microsoft.EntityFrameworkCore.SqlServer
 
-
+应该是：MySql.EntityFrameworkCore
