@@ -1,4 +1,3 @@
-Chrome  点击书签 新开标签页 用鼠标滚轮切换 Chrome 标签页
 Chrome is up to date
 Version 155.0.8059.40 (Official Build) (64-bit)
 TrendAI™ Toolbar for Enterprise
@@ -6,10 +5,4 @@ TrendAI™ Toolbar for Enterprise
 https://awesome-copilot.github.com/skill/brag-sheet/
 https://awesome-copilot.github.com/skills
 
-agent AFF
-
 status.md 记录状态
-
-Microsoft.EntityFrameworkCore.SqlServer
-
-应该是：MySql.EntityFrameworkCore
